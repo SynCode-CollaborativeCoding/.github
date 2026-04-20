@@ -1,11 +1,11 @@
 <div align="center">
-  <h1>🚀 SynCode - Collaborative Coding Platform</h1>
+  <h1>SynCode - Collaborative Coding Platform</h1>
   <p><strong>Transformando la programación en una experiencia colectiva y en tiempo real.</strong></p>
 
   <p>
     <a href="http://4.232.137.224"><b>🌐 Demo en Vivo (no disponible actualmente)</b></a> | 
-    <a href="#repositorios"><b>📦 Repositorios</b></a> | 
-    <a href="#tecnologías"><b>🛠️ Tecnologías</b></a>
+    <a href="#repositorios"><b>Repositorios</b></a> | 
+    <a href="#tecnologías"><b>Tecnologías</b></a>
   </p>
 </div>
 
@@ -14,7 +14,7 @@
 ### 📖 Sobre SynCode
 SynCode es un **IDE de código abierto y colaborativo** diseñado para desarrolladores que buscan una solución ligera y potente para programar en pareja o en equipo. Nuestra misión es facilitar el **Collaborative Coding** eliminando las barreras de configuración y permitiendo la sincronización instantánea de código, chat y cursores.
 
-### 🏗️ Arquitectura del Proyecto
+### Arquitectura del Proyecto
 La plataforma se divide en dos pilares fundamentales que trabajan en armonía:
 
 #### 1. [SynCode - Backend](https://github.com/SynCode-CollaborativeCoding/back-end)
@@ -42,14 +42,14 @@ Una interfaz minimalista y ultra rápida diseñada para la productividad.
 
 ---
 
-### 🚀 Cómo empezar
+### Cómo empezar
 Si quieres contribuir o desplegar tu propia instancia de **SynCode**, puedes encontrar las instrucciones detalladas de instalación en cada repositorio:
 1. Configura el [Servidor de API](https://github.com/SynCode-CollaborativeCoding/back-end) para gestionar la lógica y base de datos.
 2. Lanza el [Cliente Frontend](https://github.com/SynCode-CollaborativeCoding/back-end) para empezar a codear.
 
 ---
 
-### 🤝 Contribuciones
+### Contribuciones
 ¡SynCode es un proyecto de **Collaborative Coding** y está abierto a la comunidad! Si tienes ideas para mejorar el editor, optimizar el backend o añadir nuevas funcionalidades, ¡haz un Fork y envía tu Pull Request!
 
 ---
